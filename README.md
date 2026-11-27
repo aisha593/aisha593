@@ -13,5 +13,6 @@ Full-Stack Software Developer based in Dar es Salaam, Tanzania, specializing in 
 - **Visitor Management System:** Automated check-in workflow with dynamic QR code badges and printable PDF passes.
 
 #### 🔗 Connect With Me
+- **GitHub:** https://github.com/aisha593
 - **LinkedIn:** [linkedin.com/in/aisha593](https://www.linkedin.com/in/aisha593)
 - **Email:** aishaissa593@gmail.com
